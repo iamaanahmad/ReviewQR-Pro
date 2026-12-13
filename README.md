@@ -4,6 +4,8 @@
 
 [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen.svg)](https://iamaanahmad.github.io/ReviewQR-Pro/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Screenshot](/public/image.png)](Print Ready - PDF or PNG)
+
 
 ## ✨ Features
 
